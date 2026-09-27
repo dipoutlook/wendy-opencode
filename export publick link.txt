@@ -1,0 +1,14 @@
+https://opncd.ai/share/QrLKRG54
+
+
+- Clear all product images and replace them with the images in this folder path C:\Users\HP\Desktop\New folder\wendys-admin-main\wendyimg
+- Also, adding product in at the admin dashboard should have an upload image field and not paste URL.
+
+
+
+1. Currently, all images goes for Cakes. 
+- A cake image should not represent custom cakes (implement something better to portray it). 
+2. Determine and recommend best practices for Collection cards.
+3. Replace the hero image with this attached photo (deep analyze the photo and you logically use it as an introduction or representation of the custom cakes).
+
+
