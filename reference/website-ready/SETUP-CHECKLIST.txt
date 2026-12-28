@@ -1,0 +1,17 @@
+WENDY'S BAKEHOUSE WEBSITE — DEPLOYMENT CHECKLIST
+
+Website files are in this folder. Upload the CONTENTS of this folder to the document root
+for wendysbakehouse.ca after backing up the existing site.
+
+IMPORTANT BEFORE LAUNCH
+1. config.js currently has ORDER_URL empty. The order and contact forms will not submit until
+   the Google Apps Script web-app URL is configured there.
+2. Create the Google Sheet and install/deploy Code.gs from the original package. Add Stripe
+   secret key and pickup address in Apps Script Script Properties, never in website files.
+3. Test card checkout using Stripe test mode and the supplied test card, then test Interac.
+4. Confirm order emails, customer emails, payment confirmation, and sheet status updates.
+5. Only then change to the Stripe live key and publish for customers.
+6. Review prices.js, pickup/delivery options, dates marked closed, pickup address, and policies.
+7. Confirm phone/WhatsApp, email, domain, and social links are correct.
+
+Do not accept live orders until the backend and payment flows have been tested.

@@ -1,0 +1,242 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bakehouse-cream: #fffaf6;
+  --color-bakehouse-berry: #813650;
+  --color-bakehouse-rose: #bd7186;
+  --color-bakehouse-ink: #32232a;
+}
+
+:root {
+  --cream: #fffaf6;
+  --ink: #32232a;
+  --muted: #715c62;
+  --gold: #8d3655;
+  --line: #ead9d7;
+  --rose: #bd7186;
+  --shadow-soft: 0 10px 28px rgb(75 39 52 / 8%);
+  --shadow-card: 0 5px 16px rgb(75 39 52 / 7%);
+}
+
+@keyframes soft-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 12% 0%, rgb(245 224 220 / 62%), transparent 34rem),
+    radial-gradient(ellipse at 100% 44%, rgb(241 226 232 / 55%), transparent 40rem),
+    var(--cream);
+  color: var(--ink);
+}
+
+main {
+  background-color: rgb(255 250 246 / 92%);
+}
+
+h1,
+h2 {
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  color: #5b2b40;
+}
+
+#home > header {
+  animation: soft-rise 650ms cubic-bezier(0.2, 0.7, 0.25, 1) both;
+}
+
+.hero img {
+  animation: soft-rise 760ms 80ms cubic-bezier(0.2, 0.7, 0.25, 1) both;
+  border-radius: 20px;
+  box-shadow: 0 16px 38px rgb(75 39 52 / 16%);
+  transition: transform 350ms ease;
+}
+
+.hero img:hover {
+  transform: scale(1.012);
+}
+
+.hero {
+  border: 1px solid rgb(255 255 255 / 90%);
+  border-radius: 26px;
+  background: linear-gradient(132deg, #f3ded9 0%, #fff8f2 54%, #eddae3 100%);
+  box-shadow: 0 18px 42px rgb(75 39 52 / 12%);
+  padding: 16px;
+}
+
+.hero .go {
+  animation: soft-rise 620ms 140ms cubic-bezier(0.2, 0.7, 0.25, 1) both;
+}
+
+.hero .go.alt {
+  animation-delay: 220ms;
+}
+
+:focus-visible {
+  outline: 3px solid rgb(189 113 134 / 65%);
+  outline-offset: 3px;
+}
+
+nav a,
+.tabs button,
+.more,
+.step,
+.card,
+.tile,
+input,
+select,
+textarea {
+  box-shadow: var(--shadow-card);
+}
+
+nav a,
+.tabs button,
+.more,
+.tile,
+.card,
+.go,
+#sizes button,
+input,
+select,
+textarea {
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+nav a:hover,
+.tabs button:not([aria-pressed="true"]):hover,
+.more:hover,
+.tile:hover,
+.card:hover,
+#sizes button:not([aria-pressed="true"]):hover {
+  border-color: #cf9aaa;
+  box-shadow: 0 12px 24px rgb(75 39 52 / 12%);
+  transform: translateY(-2px);
+}
+
+.tabs button[aria-pressed="true"],
+nav a.on,
+.go:not(.alt) {
+  background: linear-gradient(135deg, #813650, #a54b6b);
+  border-color: #813650;
+  color: white;
+}
+
+.go:not(.alt):hover {
+  background: linear-gradient(135deg, #6e2b45, #913e5d);
+  box-shadow: 0 9px 22px rgb(129 54 80 / 22%);
+  transform: translateY(-1px);
+}
+
+.go.alt {
+  background: rgb(255 255 255 / 84%);
+  color: #6d334a;
+}
+
+.go.alt:hover {
+  border-color: #cf9aaa;
+  box-shadow: var(--shadow-soft);
+  transform: translateY(-1px);
+}
+
+.card,
+.tile,
+.step,
+nav a,
+.tabs button,
+.more,
+input,
+select,
+textarea {
+  border-color: var(--line);
+}
+
+.card,
+.tile,
+.step {
+  border-radius: 16px;
+}
+
+.card img,
+.tile img {
+  background: linear-gradient(145deg, #fff, #fcf4f1);
+  transition: transform 260ms ease;
+}
+
+.card:hover img,
+.tile:hover img {
+  transform: scale(1.025);
+}
+
+.card span,
+a {
+  color: var(--gold);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 0 4px rgb(189 113 134 / 16%);
+  outline: 0;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.wa {
+  box-shadow: 0 8px 24px rgb(11 122 75 / 24%);
+}
+
+#box {
+  background: rgb(38 24 31 / 94%);
+  backdrop-filter: blur(8px);
+}
+
+@media (min-width: 900px) {
+  body {
+    background:
+      radial-gradient(ellipse at 15% 10%, #f5e1dc 0, transparent 38rem),
+      linear-gradient(125deg, #f8ece5 0%, #f1e2e8 52%, #f4e8df 100%);
+  }
+
+  main {
+    border: 1px solid rgb(255 255 255 / 82%);
+    border-radius: 24px;
+    box-shadow: 0 24px 70px rgb(75 39 52 / 13%);
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+
+  .hero {
+    border-radius: 30px;
+    padding: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
