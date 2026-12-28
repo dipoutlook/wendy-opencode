@@ -1890,7 +1890,7 @@ export const catalogue: ProductDesign[] = [
       },
     ],
     modifiers: {
-      add: 35,
+      add_cents: 3500,
     },
     note: "Includes 3D animal toppers. Cardstock toppers are at the regular price: ask on WhatsApp.",
     sortOrder: 36,

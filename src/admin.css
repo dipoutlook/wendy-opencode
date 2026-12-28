@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bakehouse-cream: #fffaf6;
+  --color-bakehouse-berry: #813650;
+  --color-bakehouse-rose: #bd7186;
+  --color-bakehouse-ink: #32232a;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #fffaf6;
+  color: #32232a;
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid #bd7186;
+  outline-offset: 2px;
+}
+
+.admin-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 90% 0%, rgb(241 226 232 / 70%), transparent 32rem),
+    #fffaf6;
+}
+
+.admin-card {
+  border: 1px solid #ead9d7;
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 92%);
+  box-shadow: 0 8px 26px rgb(75 39 52 / 6%);
+}
+
+.admin-button {
+  border-radius: 0.75rem;
+  background: linear-gradient(135deg, #813650, #a54b6b);
+  color: white;
+  font-weight: 650;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.admin-button:hover {
+  box-shadow: 0 8px 18px rgb(129 54 80 / 20%);
+  transform: translateY(-1px);
+}
+
+.admin-input {
+  width: 100%;
+  border: 1px solid #ead9d7;
+  border-radius: 0.65rem;
+  background: white;
+  padding: 0.65rem 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
